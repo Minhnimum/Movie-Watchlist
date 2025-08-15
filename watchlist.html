@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="watchlist.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<body>
+    <header>
+            <h1>Watchlist</h1>
+            <a class="watchlist-link" id="home-link" href="index.html">Search for movies</a>
+    </header>
+     <div class="search-bar">
+            <i class="fa fa-search"></i>
+            <input type="text" placeholder="Search your watchlist" name="search" id="search-input">
+            <button type="submit" id="search-btn">Search</button>
+    </div>
+
+    <main>
+        <div class="movie-list" id="movie-list">
+            </div>
+
+        <div class="empty-state visible">
+            <h2>Your watchlist is looking a little empty...</h2>
+            <span>
+                <img src="plus.png" />
+                <a href="index.html">Let’s add some movies!</a>
+            </span>
+        </div>
+    </main>
+    
+    <script src="watchlist.js"></script>
+</body>
+</html>
