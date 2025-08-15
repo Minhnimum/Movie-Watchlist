@@ -5,7 +5,7 @@ const emptyState = document.querySelector('.empty-state');
 const failedSearch = document.querySelector('.failed-search');
 
 // OMDb API key
-const API_KEY = 'a06666f7';
+const API_KEY = 'Your API Key Here';
 
 // Event listeners
 searchBtn.addEventListener('click', handleSearch);
